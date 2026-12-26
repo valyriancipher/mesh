@@ -5,6 +5,55 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>ValyrianMesh — Zero-Server PTT Radio &amp; Offline Morse Transceiver</title>
   <meta name="description" content="Zero-server WebRTC Push-to-Talk field radio (CH 01–99) and 100% offline audio & strobe Morse code transceiver." />
+  <!-- SEO: Canonical, Open Graph, Twitter Card, Favicon & JSON-LD -->
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="webrtc walkie talkie, browser push to talk radio, offline morse code transceiver, zero server ptt radio, ValyrianMesh" />
+  <meta name="author" content="Shashwat Shukla (Valyriancipher)" />
+  <meta name="theme-color" content="#10B981" />
+  <link rel="canonical" href="https://valyriancipher.github.io/mesh/" />
+  <link rel="icon" type="image/svg+xml" href="https://valyriancipher.github.io/favicon.svg" />
+  <link rel="apple-touch-icon" href="https://valyriancipher.github.io/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Valyriancipher" />
+  <meta property="og:title" content="ValyrianMesh — Zero-Server PTT Radio & Offline Morse Transceiver" />
+  <meta property="og:description" content="Zero-server WebRTC Push-to-Talk field radio (CH 01–99) with two-way voice, Roger Beep, encrypted tactical text packets, and 100% offline audio & strobe Morse transceiver." />
+  <meta property="og:url" content="https://valyriancipher.github.io/mesh/" />
+  <meta property="og:image" content="https://valyriancipher.github.io/apple-touch-icon.png" />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="ValyrianMesh — Zero-Server PTT Radio & Offline Morse Transceiver" />
+  <meta name="twitter:description" content="Zero-server WebRTC Push-to-Talk field radio (CH 01–99) with two-way voice, Roger Beep, encrypted tactical text packets, and 100% offline audio & strobe Morse transceiver." />
+  <meta name="twitter:image" content="https://valyriancipher.github.io/apple-touch-icon.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "ValyrianMesh",
+    "alternateName": "ValyrianMesh v1.0.0",
+    "description": "Zero-server WebRTC Push-to-Talk field radio (CH 01\u201399) with two-way voice, Roger Beep, encrypted tactical text packets, and 100% offline audio & strobe Morse transceiver.",
+    "url": "https://valyriancipher.github.io/mesh/",
+    "downloadUrl": "https://github.com/valyriancipher/mesh/releases",
+    "applicationCategory": "CommunicationApplication",
+    "operatingSystem": "Web, Windows, Android",
+    "softwareVersion": "1.0.0",
+    "isAccessibleForFree": true,
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Shashwat Shukla",
+      "url": "https://github.com/valyriancipher"
+    },
+    "publisher": {
+      "@type": "Organization",
+      "name": "Valyriancipher",
+      "url": "https://valyriancipher.github.io/"
+    }
+  }
+  </script>
+  <!-- /SEO -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
@@ -271,13 +320,13 @@
     let mediaCall = null;
     let outboundCall = null;
     let remotePeerId = '';
-    let remoteStreamRef = null;
-    let remoteAnalyser = null;
-    let isReceivingVoice = false;
     let localStream = null;
+    let remoteStreamRef = null;
     let audioCtx = null;
     let analyser = null;
+    let remoteAnalyser = null;
     let isTransmitting = false;
+    let isReceivingVoice = false;
     let myCallsign = '';
     let morseTxAbort = false;
     let rxRunning = false;
